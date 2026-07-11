@@ -6,7 +6,7 @@
 <!-- SECTION A: ANIMATED HEADER -->
 <div align="center">
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px" alt="Wave" />
-  <h1>Hey there! I'm Avinash Reddy Aitha</h1>
+  <h1>Hey there! I'm Avinash </h1>
   
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Principal+QA+Engineer+%F0%9F%9A%80;9%2B+Years+of+Quality+Excellence;Automation+%7C+BDD+%7C+Agile+Expert;Breaking+Things+So+Users+Don't+Have+To!" alt="Typing SVG" />
